@@ -1,4 +1,4 @@
-# JobHub Web & Admin Portal
+# JobPulse Web & Admin Portal
 
 React + Vite + Tailwind CSS v4 + React Router + Supabase.
 
